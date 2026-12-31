@@ -128,7 +128,7 @@ export function SetupScreen({
             </h2>
             <span className={styles.sectionCount}>
               {selectedCategories.length > 0
-                ? he.setup.categoriesSelected(selectedCategories.length, CATEGORIES.length)
+                ? he.setup.categoriesSelected(selectedCategories.length, CATEGORIES.length + (customCount > 0 ? 1 : 0))
                 : null}
             </span>
             <Button variant="paper" size="sm" onClick={onOpenCategories}>
