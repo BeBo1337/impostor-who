@@ -12,7 +12,7 @@ const countCategories = (n: number) => plural(n, 'קטגוריה אחת', 'שת�
 
 export const he = {
   appName: 'מי המתחזה?',
-  tagline: 'כולם יודעים. משהו מעמיד פנים.',
+  tagline: 'כולם יודעים. מישהו מעמיד פנים.',
   secretSticker: 'סודי',
   topSecretSticker: 'סודי ביותר',
 
